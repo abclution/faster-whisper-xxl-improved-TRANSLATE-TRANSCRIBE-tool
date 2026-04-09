@@ -1,0 +1,44 @@
+#!/usr/bin/env xdg-open
+[Desktop Entry]
+Categories=Audio;Utility;
+Comment[en_US]=Transcribe or Translate Audio With Whisper AI
+Comment=Transcribe or Translate Audio With Whisper AI
+Name[en_US]=1CLICK-TRANSCRIBE-TRANSLATE
+Name=1CLICK-TRANSCRIBE-TRANSLATE
+GenericName[en_US]=1CLICK-TRANSCRIBE-TRANSLATE
+GenericName=1CLICK-TRANSCRIBE-TRANSLATE
+
+# Exec=/home/andreas/Applications/@LinuxPortableBinaries/Faster-Whisper-XXL/1clicks/@SCRIPTS/1CLICK-TRANSCRIBE-TEMPLATE-w-functions.sh transcribe-en-lyrics %F
+#Exec=/fixd-toolkit/scripts/fixd.1click-TRANSLATE+TRANSCRIBE-AIO.sh transcribe-en-lyrics %F
+#Exec=/fixd-toolkit/scripts/fixd.1click-TRANSLATE+TRANSCRIBE-AIO.sh transcribe-en-lyrics-x %F
+Exec=/fixd-toolkit/scripts/fixd.1click-TRANSLATE+TRANSCRIBE-AIO.sh transcribe-english %F
+#Exec=/fixd-toolkit/scripts/fixd.1click-TRANSLATE+TRANSCRIBE-AIO.sh transcribe-english-x %F
+#Exec=/fixd-toolkit/scripts/fixd.1click-TRANSLATE+TRANSCRIBE-AIO.sh transcribe-greek %F
+#Exec=/fixd-toolkit/scripts/fixd.1click-TRANSLATE+TRANSCRIBE-AIO.sh transcribe-greek-x %F
+#Exec=/fixd-toolkit/scripts/fixd.1click-TRANSLATE+TRANSCRIBE-AIO.sh transcribe-any %F
+#Exec=/fixd-toolkit/scripts/fixd.1click-TRANSLATE+TRANSCRIBE-AIO.sh transcribe-any-x %F
+#Exec=/fixd-toolkit/scripts/fixd.1click-TRANSLATE+TRANSCRIBE-AIO.sh translate-lyrics-gr-en %F
+#Exec=/fixd-toolkit/scripts/fixd.1click-TRANSLATE+TRANSCRIBE-AIO.sh translate-lyrics-gr-en-x %F
+#Exec=/fixd-toolkit/scripts/fixd.1click-TRANSLATE+TRANSCRIBE-AIO.sh translate-gr-en %F
+#Exec=/fixd-toolkit/scripts/fixd.1click-TRANSLATE+TRANSCRIBE-AIO.sh translate-gr-en-x %F
+#Exec=/fixd-toolkit/scripts/fixd.1click-TRANSLATE+TRANSCRIBE-AIO.sh translate-any-en %F
+#Exec=/fixd-toolkit/scripts/fixd.1click-TRANSLATE+TRANSCRIBE-AIO.sh translate-any-en-x %F
+
+#: TRANSCRIBE MUSIC LYRICS in ENGLISH.
+#: TRANSCRIBE ENGLISH audio.
+#: TRANSCRIBE GREEK audio.
+#: TRANSCRIBE ANY & MULTIPLE languages audio.
+#: TRANSLATE GREEK lyrics to ENGLISH.
+#: TRANSLATE GREEK to ENGLISH.
+#: TRANSLATE ANY & MULTIPLE languages to ENGLISH.
+
+Icon=audio-x-generic
+MimeType=audio/vnd.wave;audio/mpeg;audio/mp4;audio/flac;
+Path=
+StartupNotify=true
+Terminal=true
+TerminalOptions=
+Type=Application
+Version=1.0
+X-KDE-SubstituteUID=false
+X-KDE-Username=
